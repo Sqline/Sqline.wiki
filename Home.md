@@ -16,5 +16,9 @@ Start by adding a new Sqline project
 
 ![](http://sqline.net/wiki/newproject.png)
 
+Add the Client Framework "Sqline.ClientFramework" to your solution and reference the project from your new DataAccess project.
+
 Edit the root Sqline.config file and setup the connection string to your DB.
+
+![](http://sqline.net/wiki/editconfig.png)
 
