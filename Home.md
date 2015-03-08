@@ -18,7 +18,19 @@ Start by adding a new Sqline project
 
 Add the Client Framework "Sqline.ClientFramework" to your solution and reference the project from your new DataAccess project.
 
-Edit the root Sqline.config file and setup the connection string to your DB.
-
 ![](http://sqline.net/wiki/solutionexplorer.png)
 
+Edit the root Sqline.config file and setup the connection string to your DB.
+
+
+`<sqline xmlns="http://sqline.net/schemas/config.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://sqline.net/schemas/config.xsd http://sqline.net/schemas/config.xsd">
+  <configuration>
+    <connectionstring value="Server=127.0.0.1;Database=MyProjectDB;User Id=sa;Password=verySecurePassword;" />
+    <projecthandler namespace="ProjectName.DataAccess" name="DAHandler" />
+    <viewitems namespace="ProjectName.DataAccess.ViewItems" prefix="" postfix="">
+    </viewitems>
+    <dataitems namespace="ProjectName.DataAccess.DataItems" />
+    <methods namespace="ProjectName.DataAccess" timeout="30">
+    </methods>
+  </configuration>
+</sqline>`
