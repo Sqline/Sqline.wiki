@@ -23,7 +23,8 @@ Add the Client Framework "Sqline.ClientFramework" to your solution and reference
 Edit the root Sqline.config file and setup the connection string to your DB.
 
 
-`<sqline xmlns="http://sqline.net/schemas/config.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://sqline.net/schemas/config.xsd http://sqline.net/schemas/config.xsd">
+```xml
+<sqline xmlns="http://sqline.net/schemas/config.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://sqline.net/schemas/config.xsd http://sqline.net/schemas/config.xsd">
   <configuration>
     <connectionstring value="Server=127.0.0.1;Database=MyProjectDB;User Id=sa;Password=verySecurePassword;" />
     <projecthandler namespace="ProjectName.DataAccess" name="DAHandler" />
@@ -33,4 +34,5 @@ Edit the root Sqline.config file and setup the connection string to your DB.
     <methods namespace="ProjectName.DataAccess" timeout="30">
     </methods>
   </configuration>
-</sqline>`
+</sqline>
+```
