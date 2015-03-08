@@ -12,6 +12,9 @@ Sqline currently requires .NET 4.5 and Visual Studio 2013 (probably supports old
 
 ## How to use
 
-Start by addind a new Sqline project
+Start by adding a new Sqline project
 
 ![](http://sqline.net/wiki/newproject.png)
+
+Edit the root Sqline.config file and setup the connection string to your DB.
+
