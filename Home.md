@@ -20,5 +20,5 @@ Add the Client Framework "Sqline.ClientFramework" to your solution and reference
 
 Edit the root Sqline.config file and setup the connection string to your DB.
 
-![](http://sqline.net/wiki/editconfig.png)
+![](http://sqline.net/wiki/solutionexplorer.png)
 
