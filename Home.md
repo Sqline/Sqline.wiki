@@ -38,4 +38,21 @@ This file contains generated classes for common Insert, Update and Delete operat
 
 4\. To create a database extract, add a new Sqline Item File: Add -> New Item -> Sqline Item File.
 The added file contains a sample extract, modify to fit your scenario.
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<items xmlns="http://sqline.net/schemas/items.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://sqline.net/schemas/items.xsd http://sqline.net/schemas/items.xsd">
+	
+	<viewitem name="User">
+		<field name="Name" type="nvarchar" />
+		<field name="Email" type="nvarchar" />
+		
+		<method name="GetUsers">
+			<sql>
+				SELECT Name, Email FROM [User]
+			</sql>
+		</method>
+	</viewitem>
+	
+</items>
+```
 For Intellisense and documentation for item files, make sure Visual Studio is configured to download schema files (for vs 2015): Text Editor -> XML -> Miscellaneous -> Automatically download DTDs and schemas
