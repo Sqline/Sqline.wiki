@@ -12,16 +12,12 @@ Sqline currently requires .NET 4.5 and Visual Studio 2013 (probably supports old
 
 ## How to use
 
-Start by adding a new Sqline project
+1. Start by adding a new Sqline project
 
 ![](http://sqline.net/wiki/newproject.png)
 
-Add the Client Framework "Sqline.ClientFramework" to your solution and reference the project from your new DataAccess project.
-
-![](http://sqline.net/wiki/solutionexplorer.png)
-
-Edit the root Sqline.config file and setup the connection string to your DB.
-
+2. Edit the root Sqline.config file and setup the connection string to your DB.
+   Please note that Sqline only support Microsoft SQL Server at this point.
 
 ```xml
 <sqline xmlns="http://sqline.net/schemas/config.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://sqline.net/schemas/config.xsd http://sqline.net/schemas/config.xsd">
@@ -36,3 +32,5 @@ Edit the root Sqline.config file and setup the connection string to your DB.
   </configuration>
 </sqline>
 ```
+
+3. Build your solution
