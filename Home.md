@@ -33,4 +33,9 @@ Sqline currently requires .NET 4.5 and Visual Studio 2013 (probably supports old
 </sqline>
 ```
 
-3\. Build your solution
+3\. Build your solution and you should now see a DataItems.cs file in the root of your project. 
+This file contains generated classes for common Insert, Update and Delete operations for all your tables.
+
+4\. To create a database extract, add a new Sqline Item File: Add -> New Item -> Sqline Item File.
+The added file contains a sample extract, modify to fit your scenario.
+For Intellisense and documentation for item files, make sure Visual Studio is configured to download schema files (for vs 2015): Text Editor -> XML -> Miscellaneous -> Automatically download DTDs and schemas
