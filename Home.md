@@ -12,11 +12,11 @@ Sqline currently requires .NET 4.5 and Visual Studio 2013 (probably supports old
 
 ## How to use
 
-\1. Start by adding a new Sqline project
+1\. Start by adding a new Sqline project
 
 ![](http://sqline.net/wiki/newproject.png)
 
-\2. Edit the root Sqline.config file and setup the connection string to your DB.
+2\. Edit the root Sqline.config file and setup the connection string to your DB.
    Please note that Sqline only support Microsoft SQL Server at this point.
 
 ```xml
@@ -33,4 +33,4 @@ Sqline currently requires .NET 4.5 and Visual Studio 2013 (probably supports old
 </sqline>
 ```
 
-\3. Build your solution
+3\. Build your solution
