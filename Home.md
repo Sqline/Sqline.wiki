@@ -37,6 +37,9 @@ Sqline currently requires .NET 4.5 and Visual Studio 2013 (probably supports old
 This file contains generated classes for common Insert, Update and Delete operations for all your tables.
 
 4\. To create a database extract, add a new Sqline Item File: Add -> New Item -> Sqline Item File.
+
+![](http://sqline.net/wiki/additem.png)
+
 The added file contains a sample extract, modify to fit your scenario.
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
